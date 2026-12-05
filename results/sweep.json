@@ -1,0 +1,2202 @@
+[
+ {
+  "tasks": 70,
+  "duplicates": 28,
+  "reused": 44,
+  "wrong": 18,
+  "calibrated": 0.6703125,
+  "dataset": "tickets",
+  "validate": true,
+  "threshold": 0.1
+ },
+ {
+  "tasks": 70,
+  "duplicates": 28,
+  "reused": 37,
+  "wrong": 11,
+  "calibrated": 0.6703125,
+  "dataset": "tickets",
+  "validate": true,
+  "threshold": 0.2
+ },
+ {
+  "tasks": 70,
+  "duplicates": 28,
+  "reused": 31,
+  "wrong": 9,
+  "calibrated": 0.6703125,
+  "dataset": "tickets",
+  "validate": true,
+  "threshold": 0.3
+ },
+ {
+  "tasks": 70,
+  "duplicates": 28,
+  "reused": 29,
+  "wrong": 9,
+  "calibrated": 0.6703125,
+  "dataset": "tickets",
+  "validate": true,
+  "threshold": 0.4
+ },
+ {
+  "tasks": 70,
+  "duplicates": 28,
+  "reused": 28,
+  "wrong": 8,
+  "calibrated": 0.6703125,
+  "dataset": "tickets",
+  "validate": true,
+  "threshold": 0.5
+ },
+ {
+  "tasks": 70,
+  "duplicates": 28,
+  "reused": 21,
+  "wrong": 0,
+  "calibrated": 0.6703125,
+  "dataset": "tickets",
+  "validate": true,
+  "threshold": 0.6
+ },
+ {
+  "tasks": 70,
+  "duplicates": 28,
+  "reused": 19,
+  "wrong": 0,
+  "calibrated": 0.6703125,
+  "dataset": "tickets",
+  "validate": true,
+  "threshold": 0.7
+ },
+ {
+  "tasks": 70,
+  "duplicates": 28,
+  "reused": 14,
+  "wrong": 0,
+  "calibrated": 0.6703125,
+  "dataset": "tickets",
+  "validate": true,
+  "threshold": 0.8
+ },
+ {
+  "tasks": 70,
+  "duplicates": 28,
+  "reused": 12,
+  "wrong": 0,
+  "calibrated": 0.6703125,
+  "dataset": "tickets",
+  "validate": true,
+  "threshold": 0.9
+ },
+ {
+  "tasks": 70,
+  "duplicates": 28,
+  "reused": 11,
+  "wrong": 0,
+  "calibrated": 0.6703125,
+  "dataset": "tickets",
+  "validate": true,
+  "threshold": 1.0
+ },
+ {
+  "tasks": 70,
+  "duplicates": 28,
+  "reused": 19,
+  "wrong": 0,
+  "calibrated": 0.6703125,
+  "dataset": "tickets",
+  "validate": true,
+  "threshold": null
+ },
+ {
+  "tasks": 70,
+  "duplicates": 28,
+  "reused": 43,
+  "wrong": 17,
+  "calibrated": 0.6703125,
+  "dataset": "tickets",
+  "validate": false,
+  "threshold": 0.1
+ },
+ {
+  "tasks": 70,
+  "duplicates": 28,
+  "reused": 43,
+  "wrong": 17,
+  "calibrated": 0.6703125,
+  "dataset": "tickets",
+  "validate": false,
+  "threshold": 0.2
+ },
+ {
+  "tasks": 70,
+  "duplicates": 28,
+  "reused": 39,
+  "wrong": 16,
+  "calibrated": 0.6703125,
+  "dataset": "tickets",
+  "validate": false,
+  "threshold": 0.3
+ },
+ {
+  "tasks": 70,
+  "duplicates": 28,
+  "reused": 34,
+  "wrong": 15,
+  "calibrated": 0.6703125,
+  "dataset": "tickets",
+  "validate": false,
+  "threshold": 0.4
+ },
+ {
+  "tasks": 70,
+  "duplicates": 28,
+  "reused": 33,
+  "wrong": 14,
+  "calibrated": 0.6703125,
+  "dataset": "tickets",
+  "validate": false,
+  "threshold": 0.5
+ },
+ {
+  "tasks": 70,
+  "duplicates": 28,
+  "reused": 27,
+  "wrong": 7,
+  "calibrated": 0.6703125,
+  "dataset": "tickets",
+  "validate": false,
+  "threshold": 0.6
+ },
+ {
+  "tasks": 70,
+  "duplicates": 28,
+  "reused": 24,
+  "wrong": 6,
+  "calibrated": 0.6703125,
+  "dataset": "tickets",
+  "validate": false,
+  "threshold": 0.7
+ },
+ {
+  "tasks": 70,
+  "duplicates": 28,
+  "reused": 16,
+  "wrong": 2,
+  "calibrated": 0.6703125,
+  "dataset": "tickets",
+  "validate": false,
+  "threshold": 0.8
+ },
+ {
+  "tasks": 70,
+  "duplicates": 28,
+  "reused": 12,
+  "wrong": 0,
+  "calibrated": 0.6703125,
+  "dataset": "tickets",
+  "validate": false,
+  "threshold": 0.9
+ },
+ {
+  "tasks": 70,
+  "duplicates": 28,
+  "reused": 11,
+  "wrong": 0,
+  "calibrated": 0.6703125,
+  "dataset": "tickets",
+  "validate": false,
+  "threshold": 1.0
+ },
+ {
+  "tasks": 70,
+  "duplicates": 28,
+  "reused": 25,
+  "wrong": 7,
+  "calibrated": 0.6703125,
+  "dataset": "tickets",
+  "validate": false,
+  "threshold": null
+ },
+ {
+  "tasks": 60,
+  "duplicates": 24,
+  "reused": 31,
+  "wrong": 6,
+  "calibrated": 0.38125,
+  "dataset": "bugs",
+  "validate": true,
+  "threshold": 0.1
+ },
+ {
+  "tasks": 60,
+  "duplicates": 24,
+  "reused": 28,
+  "wrong": 4,
+  "calibrated": 0.38125,
+  "dataset": "bugs",
+  "validate": true,
+  "threshold": 0.2
+ },
+ {
+  "tasks": 60,
+  "duplicates": 24,
+  "reused": 22,
+  "wrong": 0,
+  "calibrated": 0.38125,
+  "dataset": "bugs",
+  "validate": true,
+  "threshold": 0.3
+ },
+ {
+  "tasks": 60,
+  "duplicates": 24,
+  "reused": 20,
+  "wrong": 0,
+  "calibrated": 0.38125,
+  "dataset": "bugs",
+  "validate": true,
+  "threshold": 0.4
+ },
+ {
+  "tasks": 60,
+  "duplicates": 24,
+  "reused": 18,
+  "wrong": 0,
+  "calibrated": 0.38125,
+  "dataset": "bugs",
+  "validate": true,
+  "threshold": 0.5
+ },
+ {
+  "tasks": 60,
+  "duplicates": 24,
+  "reused": 17,
+  "wrong": 0,
+  "calibrated": 0.38125,
+  "dataset": "bugs",
+  "validate": true,
+  "threshold": 0.6
+ },
+ {
+  "tasks": 60,
+  "duplicates": 24,
+  "reused": 14,
+  "wrong": 0,
+  "calibrated": 0.38125,
+  "dataset": "bugs",
+  "validate": true,
+  "threshold": 0.7
+ },
+ {
+  "tasks": 60,
+  "duplicates": 24,
+  "reused": 13,
+  "wrong": 0,
+  "calibrated": 0.38125,
+  "dataset": "bugs",
+  "validate": true,
+  "threshold": 0.8
+ },
+ {
+  "tasks": 60,
+  "duplicates": 24,
+  "reused": 10,
+  "wrong": 0,
+  "calibrated": 0.38125,
+  "dataset": "bugs",
+  "validate": true,
+  "threshold": 0.9
+ },
+ {
+  "tasks": 60,
+  "duplicates": 24,
+  "reused": 10,
+  "wrong": 0,
+  "calibrated": 0.38125,
+  "dataset": "bugs",
+  "validate": true,
+  "threshold": 1.0
+ },
+ {
+  "tasks": 60,
+  "duplicates": 24,
+  "reused": 22,
+  "wrong": 0,
+  "calibrated": 0.38125,
+  "dataset": "bugs",
+  "validate": true,
+  "threshold": null
+ },
+ {
+  "tasks": 60,
+  "duplicates": 24,
+  "reused": 35,
+  "wrong": 14,
+  "calibrated": 0.38125,
+  "dataset": "bugs",
+  "validate": false,
+  "threshold": 0.1
+ },
+ {
+  "tasks": 60,
+  "duplicates": 24,
+  "reused": 35,
+  "wrong": 14,
+  "calibrated": 0.38125,
+  "dataset": "bugs",
+  "validate": false,
+  "threshold": 0.2
+ },
+ {
+  "tasks": 60,
+  "duplicates": 24,
+  "reused": 35,
+  "wrong": 14,
+  "calibrated": 0.38125,
+  "dataset": "bugs",
+  "validate": false,
+  "threshold": 0.3
+ },
+ {
+  "tasks": 60,
+  "duplicates": 24,
+  "reused": 28,
+  "wrong": 10,
+  "calibrated": 0.38125,
+  "dataset": "bugs",
+  "validate": false,
+  "threshold": 0.4
+ },
+ {
+  "tasks": 60,
+  "duplicates": 24,
+  "reused": 25,
+  "wrong": 9,
+  "calibrated": 0.38125,
+  "dataset": "bugs",
+  "validate": false,
+  "threshold": 0.5
+ },
+ {
+  "tasks": 60,
+  "duplicates": 24,
+  "reused": 23,
+  "wrong": 8,
+  "calibrated": 0.38125,
+  "dataset": "bugs",
+  "validate": false,
+  "threshold": 0.6
+ },
+ {
+  "tasks": 60,
+  "duplicates": 24,
+  "reused": 21,
+  "wrong": 8,
+  "calibrated": 0.38125,
+  "dataset": "bugs",
+  "validate": false,
+  "threshold": 0.7
+ },
+ {
+  "tasks": 60,
+  "duplicates": 24,
+  "reused": 15,
+  "wrong": 2,
+  "calibrated": 0.38125,
+  "dataset": "bugs",
+  "validate": false,
+  "threshold": 0.8
+ },
+ {
+  "tasks": 60,
+  "duplicates": 24,
+  "reused": 11,
+  "wrong": 1,
+  "calibrated": 0.38125,
+  "dataset": "bugs",
+  "validate": false,
+  "threshold": 0.9
+ },
+ {
+  "tasks": 60,
+  "duplicates": 24,
+  "reused": 10,
+  "wrong": 0,
+  "calibrated": 0.38125,
+  "dataset": "bugs",
+  "validate": false,
+  "threshold": 1.0
+ },
+ {
+  "tasks": 60,
+  "duplicates": 24,
+  "reused": 30,
+  "wrong": 10,
+  "calibrated": 0.38125,
+  "dataset": "bugs",
+  "validate": false,
+  "threshold": null
+ },
+ {
+  "tasks": 60,
+  "duplicates": 24,
+  "reused": 24,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "docs",
+  "validate": true,
+  "threshold": 0.1
+ },
+ {
+  "tasks": 60,
+  "duplicates": 24,
+  "reused": 24,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "docs",
+  "validate": true,
+  "threshold": 0.2
+ },
+ {
+  "tasks": 60,
+  "duplicates": 24,
+  "reused": 22,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "docs",
+  "validate": true,
+  "threshold": 0.3
+ },
+ {
+  "tasks": 60,
+  "duplicates": 24,
+  "reused": 18,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "docs",
+  "validate": true,
+  "threshold": 0.4
+ },
+ {
+  "tasks": 60,
+  "duplicates": 24,
+  "reused": 18,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "docs",
+  "validate": true,
+  "threshold": 0.5
+ },
+ {
+  "tasks": 60,
+  "duplicates": 24,
+  "reused": 18,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "docs",
+  "validate": true,
+  "threshold": 0.6
+ },
+ {
+  "tasks": 60,
+  "duplicates": 24,
+  "reused": 16,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "docs",
+  "validate": true,
+  "threshold": 0.7
+ },
+ {
+  "tasks": 60,
+  "duplicates": 24,
+  "reused": 14,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "docs",
+  "validate": true,
+  "threshold": 0.8
+ },
+ {
+  "tasks": 60,
+  "duplicates": 24,
+  "reused": 13,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "docs",
+  "validate": true,
+  "threshold": 0.9
+ },
+ {
+  "tasks": 60,
+  "duplicates": 24,
+  "reused": 10,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "docs",
+  "validate": true,
+  "threshold": 1.0
+ },
+ {
+  "tasks": 60,
+  "duplicates": 24,
+  "reused": 24,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "docs",
+  "validate": true,
+  "threshold": null
+ },
+ {
+  "tasks": 60,
+  "duplicates": 24,
+  "reused": 30,
+  "wrong": 10,
+  "calibrated": 0.2,
+  "dataset": "docs",
+  "validate": false,
+  "threshold": 0.1
+ },
+ {
+  "tasks": 60,
+  "duplicates": 24,
+  "reused": 30,
+  "wrong": 10,
+  "calibrated": 0.2,
+  "dataset": "docs",
+  "validate": false,
+  "threshold": 0.2
+ },
+ {
+  "tasks": 60,
+  "duplicates": 24,
+  "reused": 29,
+  "wrong": 10,
+  "calibrated": 0.2,
+  "dataset": "docs",
+  "validate": false,
+  "threshold": 0.3
+ },
+ {
+  "tasks": 60,
+  "duplicates": 24,
+  "reused": 25,
+  "wrong": 10,
+  "calibrated": 0.2,
+  "dataset": "docs",
+  "validate": false,
+  "threshold": 0.4
+ },
+ {
+  "tasks": 60,
+  "duplicates": 24,
+  "reused": 25,
+  "wrong": 10,
+  "calibrated": 0.2,
+  "dataset": "docs",
+  "validate": false,
+  "threshold": 0.5
+ },
+ {
+  "tasks": 60,
+  "duplicates": 24,
+  "reused": 25,
+  "wrong": 10,
+  "calibrated": 0.2,
+  "dataset": "docs",
+  "validate": false,
+  "threshold": 0.6
+ },
+ {
+  "tasks": 60,
+  "duplicates": 24,
+  "reused": 23,
+  "wrong": 10,
+  "calibrated": 0.2,
+  "dataset": "docs",
+  "validate": false,
+  "threshold": 0.7
+ },
+ {
+  "tasks": 60,
+  "duplicates": 24,
+  "reused": 21,
+  "wrong": 10,
+  "calibrated": 0.2,
+  "dataset": "docs",
+  "validate": false,
+  "threshold": 0.8
+ },
+ {
+  "tasks": 60,
+  "duplicates": 24,
+  "reused": 14,
+  "wrong": 4,
+  "calibrated": 0.2,
+  "dataset": "docs",
+  "validate": false,
+  "threshold": 0.9
+ },
+ {
+  "tasks": 60,
+  "duplicates": 24,
+  "reused": 8,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "docs",
+  "validate": false,
+  "threshold": 1.0
+ },
+ {
+  "tasks": 60,
+  "duplicates": 24,
+  "reused": 30,
+  "wrong": 10,
+  "calibrated": 0.2,
+  "dataset": "docs",
+  "validate": false,
+  "threshold": null
+ },
+ {
+  "tasks": 70,
+  "duplicates": 28,
+  "reused": 28,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "citations",
+  "validate": true,
+  "threshold": 0.1
+ },
+ {
+  "tasks": 70,
+  "duplicates": 28,
+  "reused": 26,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "citations",
+  "validate": true,
+  "threshold": 0.2
+ },
+ {
+  "tasks": 70,
+  "duplicates": 28,
+  "reused": 24,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "citations",
+  "validate": true,
+  "threshold": 0.3
+ },
+ {
+  "tasks": 70,
+  "duplicates": 28,
+  "reused": 21,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "citations",
+  "validate": true,
+  "threshold": 0.4
+ },
+ {
+  "tasks": 70,
+  "duplicates": 28,
+  "reused": 21,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "citations",
+  "validate": true,
+  "threshold": 0.5
+ },
+ {
+  "tasks": 70,
+  "duplicates": 28,
+  "reused": 21,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "citations",
+  "validate": true,
+  "threshold": 0.6
+ },
+ {
+  "tasks": 70,
+  "duplicates": 28,
+  "reused": 19,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "citations",
+  "validate": true,
+  "threshold": 0.7
+ },
+ {
+  "tasks": 70,
+  "duplicates": 28,
+  "reused": 18,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "citations",
+  "validate": true,
+  "threshold": 0.8
+ },
+ {
+  "tasks": 70,
+  "duplicates": 28,
+  "reused": 16,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "citations",
+  "validate": true,
+  "threshold": 0.9
+ },
+ {
+  "tasks": 70,
+  "duplicates": 28,
+  "reused": 16,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "citations",
+  "validate": true,
+  "threshold": 1.0
+ },
+ {
+  "tasks": 70,
+  "duplicates": 28,
+  "reused": 26,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "citations",
+  "validate": true,
+  "threshold": null
+ },
+ {
+  "tasks": 70,
+  "duplicates": 28,
+  "reused": 49,
+  "wrong": 25,
+  "calibrated": 0.2,
+  "dataset": "citations",
+  "validate": false,
+  "threshold": 0.1
+ },
+ {
+  "tasks": 70,
+  "duplicates": 28,
+  "reused": 46,
+  "wrong": 22,
+  "calibrated": 0.2,
+  "dataset": "citations",
+  "validate": false,
+  "threshold": 0.2
+ },
+ {
+  "tasks": 70,
+  "duplicates": 28,
+  "reused": 40,
+  "wrong": 18,
+  "calibrated": 0.2,
+  "dataset": "citations",
+  "validate": false,
+  "threshold": 0.3
+ },
+ {
+  "tasks": 70,
+  "duplicates": 28,
+  "reused": 35,
+  "wrong": 16,
+  "calibrated": 0.2,
+  "dataset": "citations",
+  "validate": false,
+  "threshold": 0.4
+ },
+ {
+  "tasks": 70,
+  "duplicates": 28,
+  "reused": 35,
+  "wrong": 16,
+  "calibrated": 0.2,
+  "dataset": "citations",
+  "validate": false,
+  "threshold": 0.5
+ },
+ {
+  "tasks": 70,
+  "duplicates": 28,
+  "reused": 34,
+  "wrong": 15,
+  "calibrated": 0.2,
+  "dataset": "citations",
+  "validate": false,
+  "threshold": 0.6
+ },
+ {
+  "tasks": 70,
+  "duplicates": 28,
+  "reused": 30,
+  "wrong": 13,
+  "calibrated": 0.2,
+  "dataset": "citations",
+  "validate": false,
+  "threshold": 0.7
+ },
+ {
+  "tasks": 70,
+  "duplicates": 28,
+  "reused": 25,
+  "wrong": 9,
+  "calibrated": 0.2,
+  "dataset": "citations",
+  "validate": false,
+  "threshold": 0.8
+ },
+ {
+  "tasks": 70,
+  "duplicates": 28,
+  "reused": 17,
+  "wrong": 2,
+  "calibrated": 0.2,
+  "dataset": "citations",
+  "validate": false,
+  "threshold": 0.9
+ },
+ {
+  "tasks": 70,
+  "duplicates": 28,
+  "reused": 15,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "citations",
+  "validate": false,
+  "threshold": 1.0
+ },
+ {
+  "tasks": 70,
+  "duplicates": 28,
+  "reused": 46,
+  "wrong": 22,
+  "calibrated": 0.2,
+  "dataset": "citations",
+  "validate": false,
+  "threshold": null
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 15,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "hosts",
+  "validate": true,
+  "threshold": 0.1
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 14,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "hosts",
+  "validate": true,
+  "threshold": 0.2
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 12,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "hosts",
+  "validate": true,
+  "threshold": 0.3
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 12,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "hosts",
+  "validate": true,
+  "threshold": 0.4
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 12,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "hosts",
+  "validate": true,
+  "threshold": 0.5
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 12,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "hosts",
+  "validate": true,
+  "threshold": 0.6
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 12,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "hosts",
+  "validate": true,
+  "threshold": 0.7
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 10,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "hosts",
+  "validate": true,
+  "threshold": 0.8
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 8,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "hosts",
+  "validate": true,
+  "threshold": 0.9
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 7,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "hosts",
+  "validate": true,
+  "threshold": 1.0
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 14,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "hosts",
+  "validate": true,
+  "threshold": null
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 27,
+  "wrong": 17,
+  "calibrated": 0.2,
+  "dataset": "hosts",
+  "validate": false,
+  "threshold": 0.1
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 26,
+  "wrong": 16,
+  "calibrated": 0.2,
+  "dataset": "hosts",
+  "validate": false,
+  "threshold": 0.2
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 25,
+  "wrong": 15,
+  "calibrated": 0.2,
+  "dataset": "hosts",
+  "validate": false,
+  "threshold": 0.3
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 24,
+  "wrong": 14,
+  "calibrated": 0.2,
+  "dataset": "hosts",
+  "validate": false,
+  "threshold": 0.4
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 22,
+  "wrong": 11,
+  "calibrated": 0.2,
+  "dataset": "hosts",
+  "validate": false,
+  "threshold": 0.5
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 19,
+  "wrong": 8,
+  "calibrated": 0.2,
+  "dataset": "hosts",
+  "validate": false,
+  "threshold": 0.6
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 18,
+  "wrong": 7,
+  "calibrated": 0.2,
+  "dataset": "hosts",
+  "validate": false,
+  "threshold": 0.7
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 12,
+  "wrong": 2,
+  "calibrated": 0.2,
+  "dataset": "hosts",
+  "validate": false,
+  "threshold": 0.8
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 10,
+  "wrong": 2,
+  "calibrated": 0.2,
+  "dataset": "hosts",
+  "validate": false,
+  "threshold": 0.9
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 6,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "hosts",
+  "validate": false,
+  "threshold": 1.0
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 26,
+  "wrong": 16,
+  "calibrated": 0.2,
+  "dataset": "hosts",
+  "validate": false,
+  "threshold": null
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 16,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "configs",
+  "validate": true,
+  "threshold": 0.1
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 15,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "configs",
+  "validate": true,
+  "threshold": 0.2
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 12,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "configs",
+  "validate": true,
+  "threshold": 0.3
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 11,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "configs",
+  "validate": true,
+  "threshold": 0.4
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 11,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "configs",
+  "validate": true,
+  "threshold": 0.5
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 10,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "configs",
+  "validate": true,
+  "threshold": 0.6
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 10,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "configs",
+  "validate": true,
+  "threshold": 0.7
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 8,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "configs",
+  "validate": true,
+  "threshold": 0.8
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 8,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "configs",
+  "validate": true,
+  "threshold": 0.9
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 7,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "configs",
+  "validate": true,
+  "threshold": 1.0
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 15,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "configs",
+  "validate": true,
+  "threshold": null
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 28,
+  "wrong": 15,
+  "calibrated": 0.2,
+  "dataset": "configs",
+  "validate": false,
+  "threshold": 0.1
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 28,
+  "wrong": 15,
+  "calibrated": 0.2,
+  "dataset": "configs",
+  "validate": false,
+  "threshold": 0.2
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 26,
+  "wrong": 13,
+  "calibrated": 0.2,
+  "dataset": "configs",
+  "validate": false,
+  "threshold": 0.3
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 23,
+  "wrong": 13,
+  "calibrated": 0.2,
+  "dataset": "configs",
+  "validate": false,
+  "threshold": 0.4
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 22,
+  "wrong": 12,
+  "calibrated": 0.2,
+  "dataset": "configs",
+  "validate": false,
+  "threshold": 0.5
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 18,
+  "wrong": 10,
+  "calibrated": 0.2,
+  "dataset": "configs",
+  "validate": false,
+  "threshold": 0.6
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 14,
+  "wrong": 5,
+  "calibrated": 0.2,
+  "dataset": "configs",
+  "validate": false,
+  "threshold": 0.7
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 11,
+  "wrong": 4,
+  "calibrated": 0.2,
+  "dataset": "configs",
+  "validate": false,
+  "threshold": 0.8
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 8,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "configs",
+  "validate": false,
+  "threshold": 0.9
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 7,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "configs",
+  "validate": false,
+  "threshold": 1.0
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 28,
+  "wrong": 15,
+  "calibrated": 0.2,
+  "dataset": "configs",
+  "validate": false,
+  "threshold": null
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 15,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "code",
+  "validate": true,
+  "threshold": 0.1
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 13,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "code",
+  "validate": true,
+  "threshold": 0.2
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 12,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "code",
+  "validate": true,
+  "threshold": 0.3
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 12,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "code",
+  "validate": true,
+  "threshold": 0.4
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 12,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "code",
+  "validate": true,
+  "threshold": 0.5
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 11,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "code",
+  "validate": true,
+  "threshold": 0.6
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 10,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "code",
+  "validate": true,
+  "threshold": 0.7
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 9,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "code",
+  "validate": true,
+  "threshold": 0.8
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 7,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "code",
+  "validate": true,
+  "threshold": 0.9
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 7,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "code",
+  "validate": true,
+  "threshold": 1.0
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 13,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "code",
+  "validate": true,
+  "threshold": null
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 30,
+  "wrong": 18,
+  "calibrated": 0.2,
+  "dataset": "code",
+  "validate": false,
+  "threshold": 0.1
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 30,
+  "wrong": 18,
+  "calibrated": 0.2,
+  "dataset": "code",
+  "validate": false,
+  "threshold": 0.2
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 29,
+  "wrong": 17,
+  "calibrated": 0.2,
+  "dataset": "code",
+  "validate": false,
+  "threshold": 0.3
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 26,
+  "wrong": 13,
+  "calibrated": 0.2,
+  "dataset": "code",
+  "validate": false,
+  "threshold": 0.4
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 25,
+  "wrong": 13,
+  "calibrated": 0.2,
+  "dataset": "code",
+  "validate": false,
+  "threshold": 0.5
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 22,
+  "wrong": 11,
+  "calibrated": 0.2,
+  "dataset": "code",
+  "validate": false,
+  "threshold": 0.6
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 16,
+  "wrong": 6,
+  "calibrated": 0.2,
+  "dataset": "code",
+  "validate": false,
+  "threshold": 0.7
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 13,
+  "wrong": 4,
+  "calibrated": 0.2,
+  "dataset": "code",
+  "validate": false,
+  "threshold": 0.8
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 8,
+  "wrong": 1,
+  "calibrated": 0.2,
+  "dataset": "code",
+  "validate": false,
+  "threshold": 0.9
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 7,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "code",
+  "validate": false,
+  "threshold": 1.0
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 30,
+  "wrong": 18,
+  "calibrated": 0.2,
+  "dataset": "code",
+  "validate": false,
+  "threshold": null
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 16,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "threads",
+  "validate": true,
+  "threshold": 0.1
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 14,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "threads",
+  "validate": true,
+  "threshold": 0.2
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 14,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "threads",
+  "validate": true,
+  "threshold": 0.3
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 12,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "threads",
+  "validate": true,
+  "threshold": 0.4
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 12,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "threads",
+  "validate": true,
+  "threshold": 0.5
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 11,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "threads",
+  "validate": true,
+  "threshold": 0.6
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 11,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "threads",
+  "validate": true,
+  "threshold": 0.7
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 9,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "threads",
+  "validate": true,
+  "threshold": 0.8
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 7,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "threads",
+  "validate": true,
+  "threshold": 0.9
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 7,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "threads",
+  "validate": true,
+  "threshold": 1.0
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 14,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "threads",
+  "validate": true,
+  "threshold": null
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 24,
+  "wrong": 16,
+  "calibrated": 0.2,
+  "dataset": "threads",
+  "validate": false,
+  "threshold": 0.1
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 24,
+  "wrong": 16,
+  "calibrated": 0.2,
+  "dataset": "threads",
+  "validate": false,
+  "threshold": 0.2
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 23,
+  "wrong": 13,
+  "calibrated": 0.2,
+  "dataset": "threads",
+  "validate": false,
+  "threshold": 0.3
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 22,
+  "wrong": 12,
+  "calibrated": 0.2,
+  "dataset": "threads",
+  "validate": false,
+  "threshold": 0.4
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 21,
+  "wrong": 11,
+  "calibrated": 0.2,
+  "dataset": "threads",
+  "validate": false,
+  "threshold": 0.5
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 20,
+  "wrong": 10,
+  "calibrated": 0.2,
+  "dataset": "threads",
+  "validate": false,
+  "threshold": 0.6
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 13,
+  "wrong": 2,
+  "calibrated": 0.2,
+  "dataset": "threads",
+  "validate": false,
+  "threshold": 0.7
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 11,
+  "wrong": 2,
+  "calibrated": 0.2,
+  "dataset": "threads",
+  "validate": false,
+  "threshold": 0.8
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 8,
+  "wrong": 1,
+  "calibrated": 0.2,
+  "dataset": "threads",
+  "validate": false,
+  "threshold": 0.9
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 7,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "threads",
+  "validate": false,
+  "threshold": 1.0
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 24,
+  "wrong": 16,
+  "calibrated": 0.2,
+  "dataset": "threads",
+  "validate": false,
+  "threshold": null
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 15,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "revisions",
+  "validate": true,
+  "threshold": 0.1
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 13,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "revisions",
+  "validate": true,
+  "threshold": 0.2
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 13,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "revisions",
+  "validate": true,
+  "threshold": 0.3
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 13,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "revisions",
+  "validate": true,
+  "threshold": 0.4
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 13,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "revisions",
+  "validate": true,
+  "threshold": 0.5
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 12,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "revisions",
+  "validate": true,
+  "threshold": 0.6
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 11,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "revisions",
+  "validate": true,
+  "threshold": 0.7
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 9,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "revisions",
+  "validate": true,
+  "threshold": 0.8
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 7,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "revisions",
+  "validate": true,
+  "threshold": 0.9
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 7,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "revisions",
+  "validate": true,
+  "threshold": 1.0
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 13,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "revisions",
+  "validate": true,
+  "threshold": null
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 29,
+  "wrong": 15,
+  "calibrated": 0.2,
+  "dataset": "revisions",
+  "validate": false,
+  "threshold": 0.1
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 28,
+  "wrong": 14,
+  "calibrated": 0.2,
+  "dataset": "revisions",
+  "validate": false,
+  "threshold": 0.2
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 28,
+  "wrong": 14,
+  "calibrated": 0.2,
+  "dataset": "revisions",
+  "validate": false,
+  "threshold": 0.3
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 26,
+  "wrong": 13,
+  "calibrated": 0.2,
+  "dataset": "revisions",
+  "validate": false,
+  "threshold": 0.4
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 23,
+  "wrong": 10,
+  "calibrated": 0.2,
+  "dataset": "revisions",
+  "validate": false,
+  "threshold": 0.5
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 21,
+  "wrong": 9,
+  "calibrated": 0.2,
+  "dataset": "revisions",
+  "validate": false,
+  "threshold": 0.6
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 17,
+  "wrong": 7,
+  "calibrated": 0.2,
+  "dataset": "revisions",
+  "validate": false,
+  "threshold": 0.7
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 10,
+  "wrong": 1,
+  "calibrated": 0.2,
+  "dataset": "revisions",
+  "validate": false,
+  "threshold": 0.8
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 8,
+  "wrong": 1,
+  "calibrated": 0.2,
+  "dataset": "revisions",
+  "validate": false,
+  "threshold": 0.9
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 7,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "revisions",
+  "validate": false,
+  "threshold": 1.0
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 28,
+  "wrong": 14,
+  "calibrated": 0.2,
+  "dataset": "revisions",
+  "validate": false,
+  "threshold": null
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 15,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "logs",
+  "validate": true,
+  "threshold": 0.1
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 13,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "logs",
+  "validate": true,
+  "threshold": 0.2
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 12,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "logs",
+  "validate": true,
+  "threshold": 0.3
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 12,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "logs",
+  "validate": true,
+  "threshold": 0.4
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 12,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "logs",
+  "validate": true,
+  "threshold": 0.5
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 11,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "logs",
+  "validate": true,
+  "threshold": 0.6
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 10,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "logs",
+  "validate": true,
+  "threshold": 0.7
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 9,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "logs",
+  "validate": true,
+  "threshold": 0.8
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 7,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "logs",
+  "validate": true,
+  "threshold": 0.9
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 7,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "logs",
+  "validate": true,
+  "threshold": 1.0
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 13,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "logs",
+  "validate": true,
+  "threshold": null
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 23,
+  "wrong": 12,
+  "calibrated": 0.2,
+  "dataset": "logs",
+  "validate": false,
+  "threshold": 0.1
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 23,
+  "wrong": 12,
+  "calibrated": 0.2,
+  "dataset": "logs",
+  "validate": false,
+  "threshold": 0.2
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 23,
+  "wrong": 12,
+  "calibrated": 0.2,
+  "dataset": "logs",
+  "validate": false,
+  "threshold": 0.3
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 21,
+  "wrong": 10,
+  "calibrated": 0.2,
+  "dataset": "logs",
+  "validate": false,
+  "threshold": 0.4
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 21,
+  "wrong": 10,
+  "calibrated": 0.2,
+  "dataset": "logs",
+  "validate": false,
+  "threshold": 0.5
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 16,
+  "wrong": 6,
+  "calibrated": 0.2,
+  "dataset": "logs",
+  "validate": false,
+  "threshold": 0.6
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 13,
+  "wrong": 4,
+  "calibrated": 0.2,
+  "dataset": "logs",
+  "validate": false,
+  "threshold": 0.7
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 11,
+  "wrong": 2,
+  "calibrated": 0.2,
+  "dataset": "logs",
+  "validate": false,
+  "threshold": 0.8
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 8,
+  "wrong": 1,
+  "calibrated": 0.2,
+  "dataset": "logs",
+  "validate": false,
+  "threshold": 0.9
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 7,
+  "wrong": 0,
+  "calibrated": 0.2,
+  "dataset": "logs",
+  "validate": false,
+  "threshold": 1.0
+ },
+ {
+  "tasks": 40,
+  "duplicates": 16,
+  "reused": 23,
+  "wrong": 12,
+  "calibrated": 0.2,
+  "dataset": "logs",
+  "validate": false,
+  "threshold": null
+ }
+]
